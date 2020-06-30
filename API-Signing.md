@@ -1,4 +1,4 @@
-We use API signing to verify the identities of our service providers, Discovery Provider and Creator Node. These two types of service providers adhere to the following high level steps to implement API signing:
+We use API signing to verify the identities of service providers running Discovery Provider and Creator Node services. These two types of service providers adhere to the following high level steps to implement API signing:
 
 To generate the signature, we need to:
 1. Sort then hash the endpoint response along with a timestamp of when the data was queried
